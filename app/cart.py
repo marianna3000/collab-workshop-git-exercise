@@ -9,3 +9,7 @@ def calculate_total(items: list) -> float:
 def apply_discount(total: float, discount_pct: float) -> float:
     """Apply a percentage discount to a total."""
     return total * (1 - discount_pct / 100)
+
+def apply_loyalty_points(total: float, points: int) -> float:
+    """Deduct loyalty points from total (1 point = 0.01 EUR)."""
+    return max(0, total - points * 0.01)
