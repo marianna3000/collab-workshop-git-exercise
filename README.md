@@ -11,3 +11,6 @@ A tiny Python app used for the git collaboration workshop exercise.
 ```
 python -m pytest tests/
 ```
+
+## Specials
+Access today's specials via `get_specials()` in menu.py
