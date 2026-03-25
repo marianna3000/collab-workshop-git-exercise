@@ -16,3 +16,12 @@ def get_price(item: str) -> float:
 def list_items() -> list:
     """Return all available menu items."""
     return list(MENU.keys())
+
+SPECIALS = {
+    "pasta": 9.00,
+    "soup":  5.50,
+}
+
+def get_specials() -> dict:
+    """Return today's specials."""
+    return SPECIALS
