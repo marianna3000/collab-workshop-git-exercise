@@ -6,3 +6,7 @@ def test_calculate_total():
 
 def test_apply_discount():
     assert apply_discount(100.0, 10) == 90.0
+
+def test_loyalty_points():
+    from app.cart import apply_loyalty_points
+    assert apply_loyalty_points(10.0, 100) == 9.0
